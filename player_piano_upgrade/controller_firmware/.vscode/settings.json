@@ -1,3 +1,4 @@
 {
-    "idf.currentSetup": "/home/kyle/.espressif/v6.1.1/esp-idf"
+    "idf.currentSetup": "/home/kyle/.espressif/v6.1.1/esp-idf",
+    "cmake.sourceDirectory": "/home/kyle/GitHub/rollscanner/player_piano_upgrade/controller_firmware/player_piano_controller_firmware"
 }
